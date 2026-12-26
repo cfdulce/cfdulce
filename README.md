@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="./banner.svg" alt="Dulce Carrillo - Multimedia Forensics &amp; GIS Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/cfdulce/cfdulce/refs/heads/main/banner.svg" alt="Dulce Carrillo - Multimedia Forensics &amp; GIS Banner" width="100%" />
 </div>
 
 ### Hi, I'm Dulce!
