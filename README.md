@@ -1,3 +1,7 @@
+<div align="left">
+  <img src="./banner.svg" alt="Dulce Carrillo - Multimedia Forensics &amp; GIS Banner" width="100%" />
+</div>
+
 ### Hi, I'm Dulce!
 
 I am a **Forensic and Investigative Sciences (FIVS)** student with a minor in **Geographic Information Science and Technology (GIST)** and an **AAS in Computer Programming**. I combine programming, spatial mapping, and investigative methodologies to analyze digital and physical evidence.
