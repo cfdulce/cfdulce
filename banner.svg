@@ -1,24 +1,25 @@
 <svg width="850" height="200" viewBox="0 0 850 200" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Dark Slate Background Gradient -->
+    <!-- Warm Taupe / Stone Gradient matching LinkedIn -->
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161b22"/>
+      <stop offset="0%" stop-color="#a89e94"/>
+      <stop offset="50%" stop-color="#c4bbb1"/>
+      <stop offset="100%" stop-color="#b2a89e"/>
     </linearGradient>
 
-    <!-- GIS Coordinate Grid Pattern -->
+    <!-- Subtle Cream Coordinate Grid Pattern -->
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="1"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
     </pattern>
   </defs>
 
   <!-- Base & Grid -->
   <rect width="850" height="200" rx="8" fill="url(#bg)"/>
   <rect width="850" height="200" rx="8" fill="url(#grid)"/>
-  <rect x="1" y="1" width="848" height="198" rx="8" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="848" height="198" rx="8" fill="none" stroke="#8c8278" stroke-width="1.5"/>
 
   <!-- Subtle Topographic Contour Lines (Right Side) -->
-  <g fill="none" stroke="#58a6ff" stroke-opacity="0.18" stroke-width="1.5">
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1.5">
     <path d="M 620,200 C 640,140 700,130 730,80 C 760,30 810,20 850,0" />
     <path d="M 660,200 C 680,155 725,145 755,100 C 785,55 820,45 850,30" />
     <path d="M 700,200 C 720,170 755,160 780,120 C 805,80 830,70 850,60" />
@@ -26,9 +27,9 @@
   </g>
 
   <!-- Forensics Crosshair & GPS Marker Accent -->
-  <g stroke="#58a6ff" stroke-opacity="0.45" stroke-width="1.2">
+  <g stroke="#4a423b" stroke-opacity="0.65" stroke-width="1.2">
     <circle cx="755" cy="100" r="14" fill="none"/>
-    <circle cx="755" cy="100" r="3" fill="#58a6ff" fill-opacity="0.6"/>
+    <circle cx="755" cy="100" r="3" fill="#4a423b" fill-opacity="0.8"/>
     <line x1="733" y1="100" x2="745" y2="100"/>
     <line x1="765" y1="100" x2="777" y2="100"/>
     <line x1="755" y1="78" x2="755" y2="90"/>
@@ -36,22 +37,23 @@
   </g>
 
   <!-- Terminal Prompt Tag -->
-  <text x="45" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#58a6ff" letter-spacing="1">
+  <text x="45" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#4a423b" font-weight="600" letter-spacing="1">
     &gt; FORENSIC_INVESTIGATION // GIS_MAPPING // PROGRAMMING
   </text>
 
   <!-- Main Name -->
-  <text x="45" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#f0f6fc">
+  <text x="45" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#ffffff">
     Dulce Carrillo
   </text>
 
   <!-- Subtitle / Focus Areas -->
-  <text x="45" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">
+  <text x="45" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#faf8f5">
     Multimedia Forensics  •  Scene &amp; Vehicle Reconstruction  •  Geospatial Analysis
   </text>
 
   <!-- Bottom Metadata Bar -->
-  <text x="45" y="175" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#6e7681">
+  <text x="45" y="175" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#4a423b" font-weight="600">
     [FIVS]  [GIST Minor]  [AAS Computer Programming]
   </text>
 </svg>
+
