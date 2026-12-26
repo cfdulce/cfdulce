@@ -1,29 +1,28 @@
-<div align="left">
-  <img height="196" src="https://t3.ftcdn.net/jpg/06/07/88/28/360_F_607882860_sdl34yRos3YxVL1REdsvLbbCKsOd0uxl.jpg"  />
-</div>
+### Hi, I'm Dulce!
 
-###
+I am a **Forensic and Investigative Sciences (FIVS)** student with a minor in **Geographic Information Science and Technology (GIST)** and an **AAS in Computer Programming**. I combine programming, spatial mapping, and investigative methodologies to analyze digital and physical evidence.
 
-<h1 align="left">Hi, I'm Dulce!</h1>
+**Areas of Interest:**
+- **Multimedia & Digital Forensics:** Metadata extraction, file structure analysis, and digital evidence integrity.
+- **Scene & Vehicle Reconstruction:** Crash/crime scene mapping, photogrammetry workflows, and event data analysis.
+- **Geospatial Intelligence (GIST):** Spatial data visualization, GPS/location artifact mapping, and GIS scripting.
 
-###
+**Technical Skills:**
+- **Languages:** Python, C++, C#, SQL,.Net, PHP
+- **Forensics & Spatial Tools:** EXIF/Metadata analysis, GIS mapping & spatial databases
 
-<p align="left">📚I’m currently working on personal learning projects + improve my skills and language fluency<br><br>🌱 I’m currently learning JavaScript and  how to utilize multiple languages to create complex programs<br><br>🤝 I’m looking for help with PHP implementation in projects with SQL<br><br>💬 Ask me about how to start up a project, project documentation, how to start learning how to code! I can help you get started with your first project :)<br><br>📫 How to reach me dcarrillofndz@gmail.com<br><br>📄 Know about my experiences https://www.linkedin.com/in/dulce-carrillo-fern%C3%A1ndez/</p>
+**Connect with me:**
+- **Email:** d.carrillofernandez@hotmail.com
+- **LinkedIn:** [Dulce Carrillo Fernández](https://www.linkedin.com/in/dulcecarrillofernandez/)
 
 ###
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="blender logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" height="40" alt="apple logo"  />
-  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
   <img width="12" />
