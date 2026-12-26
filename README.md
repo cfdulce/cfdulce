@@ -1,5 +1,5 @@
 <div align="left">
-  <img src="https://raw.githubusercontent.com/cfdulce/cfdulce/refs/heads/main/banner.svg" alt="Dulce Carrillo - Multimedia Forensics &amp; GIS Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/cfdulce/cfdulce/3fbcd65e0ed3c0262c54ac73cafc68e423e2d46d/banner.svg" alt="Dulce Carrillo - Multimedia Forensics &amp; GIS Banner" width="100%" />
 </div>
 
 ### Hi, I'm Dulce!
@@ -12,7 +12,7 @@ I am a **Forensic and Investigative Sciences (FIVS)** student with a minor in **
 - **Geospatial Intelligence (GIST):** Spatial data visualization, GPS/location artifact mapping, and GIS scripting.
 
 **Technical Skills:**
-- **Languages:** Python, C++, C#, SQL,.Net, PHP
+- **Languages:** Python, C++, C#, SQL, .Net
 - **Forensics & Spatial Tools:** EXIF/Metadata analysis, GIS mapping & spatial databases
 
 **Connect with me:**
